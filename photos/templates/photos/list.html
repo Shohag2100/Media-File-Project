@@ -1,0 +1,23 @@
+<!-- photos/templates/photos/list.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Photo List</title>
+</head>
+<body>
+    <h2>All Photos</h2>
+    <ul>
+        {% for photo in photos %}
+            <li>
+                <img src="{{ photo.image.url }}" alt="{{ photo.description }}" width="100">
+                <p>{{ photo.description }}</p>
+                <a href="{% url 'update_photo' photo.pk %}">Update</a>
+                <a href="{% url 'delete_photo' photo.pk %}">Delete</a>
+            </li>
+        {% endfor %}
+    </ul>
+    <br>
+    <a href="{% url 'upload_photo' %}">Upload a New Photo</a>
+</body>
+</html>

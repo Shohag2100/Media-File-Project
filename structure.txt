@@ -1,0 +1,21 @@
+myproject/
+    ├── media/                     # Directory to store uploaded media files
+    ├── photos/                    # Django app for photo upload
+        ├── __init__.py
+        ├── admin.py
+        ├── apps.py
+        ├── models.py              # Model to handle photos
+        ├── views.py               # Views to handle the logic
+        ├── urls.py                # URL routing
+        ├── forms.py               # Form for photo upload
+        └── templates/
+            └── photos/
+                ├── upload.html   # Template for uploading photos
+                ├── list.html     # Template for listing photos
+                └── update.html   # Template for updating photos
+    ├── myproject/
+        ├── __init__.py
+        ├── settings.py            # Project settings
+        ├── urls.py                # Project URL routing
+        ├── wsgi.py
+    ├── manage.py

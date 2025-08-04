@@ -1,0 +1,18 @@
+<!-- photos/templates/photos/update.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Photo</title>
+</head>
+<body>
+    <h2>Update Photo</h2>
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Update</button>
+    </form>
+    <br>
+    <a href="{% url 'photo_list' %}">Back to Photo List</a>
+</body>
+</html>
